@@ -1,0 +1,66 @@
+
+@media (max-width : 1010px) {
+
+    /* Header Section Start Here */
+    header{
+
+        .container{
+
+            .d-flex{
+                flex-direction: column;
+
+                .logo{
+
+                }
+                .list{
+                    margin-top: 20px;
+
+                    > .d-flex{
+                        flex-direction: row;
+                    }
+                }
+                .btn-area{
+                    
+                    > .d-flex{
+                        justify-content: space-between;
+
+                        a{
+                            margin-top: 30px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    /* Header Section End Here */
+    /* Banner Section Start Here */
+    .banner{
+
+        .banner-items{
+
+            .banner-text{
+                padding: 0 15px 0 15px;
+                
+            }
+            .banner-img{
+
+            }
+        }
+    }
+    /* Banner Section End Here */
+
+}
+
+@media (max-width : 768px) {
+    
+    .d-flex{
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width : 576px) {
+    body{
+        background-color: yellow;
+    }
+}

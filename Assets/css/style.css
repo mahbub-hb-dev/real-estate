@@ -1,0 +1,757 @@
+/***********************************************************************
+                    Common CSS Start From Here 
+************************************************************************/
+:root {
+    --primary-color : #5965E7;
+    --secondary-color : #0554F2;
+    --body-color : #3E4A65;
+    --title-color : #0E1336;
+    --white-color : white;
+    --body-gradient-color : linear-gradient(to right, #F5F6FE, #DBDEFF);
+    --primary-font : "Montserrat", sans-serif;
+    --font-normal : 400;
+    --font-bold : 700;
+    --transition : all ease 0.3s;
+}
+body{
+    font-family: var(--primary-font);
+    color: var(--body-color);
+    font-weight: var(--font-normal);
+}
+h1, h2, h3, h4, h5, h6 {
+    color: var(--title-color);
+    font-weight: var(--font-bold);
+}
+/* Common h2 design Start */
+h2{
+    text-align: center;
+    font-size: 40px;
+
+    span{
+        color: var(--primary-color);
+    }
+}
+/* Common h2 design End */
+.text-primary {
+    color: var(--primary-color);
+}
+.bg-primary {
+    background-color: var(--primary-color);
+}
+.text-body {
+    color: var(--body-color);
+}
+.btn-primary {
+    padding: 15px 26px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 8px;
+    display: inline-block;
+
+    transition: var(--transition);
+    &:hover{
+        box-shadow: 3px 3px 10px var(--body-color);
+    }
+}
+.btn-secondary {
+    margin-top: 10px;
+    padding: 15px 30px;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    border-radius: 8px;
+    display: inline-block;
+
+    transition: var(--transition);
+    &:hover{
+        box-shadow: 3px 3px 10px var(--body-color);
+    }
+}
+/***********************************************************************
+                    Common CSS End Here 
+************************************************************************/
+
+/***********************************************************************
+                    Header Section Start From Here 
+************************************************************************/
+
+.header{
+    padding-top: 30px;
+    background-image: var(--body-gradient-color);
+
+    .container{
+        
+            .logo{
+                img{
+                    max-width: 130px;
+                }
+            }
+            .list{
+                a{
+                    display: inline-block;
+                    margin: 0 10px;
+                    transition: var(--transition);
+                    &:hover{
+                        color: var(--primary-color);
+                        font-weight: var(--font-bold);
+                    }
+                }
+                ul li:first-child{
+                    a{
+                        color: var(--primary-color);
+                        font-weight: var(--font-bold);
+                    }
+                }
+            }
+            .btn-area{
+                a{
+                    font-size: 15px;
+                    font-weight: var(--font-bold);
+                    transition: var(--transition);
+                }
+                a:first-child {
+                    color: var(--title-color);
+                    margin-right: 15px;
+                    &:hover {
+                        color: var(--primary-color);
+                    }
+                }
+            }
+    }
+}
+/***********************************************************************
+                    Header Section End Here 
+************************************************************************/
+
+/***********************************************************************
+                    Banner Section Design Start Here 
+************************************************************************/
+.banner{
+    /* margin: 40px 0; */
+    padding: 40px 0;
+    background-image: var(--body-gradient-color);
+
+    .banner-items{
+
+        .banner-text{
+            width: 50%;
+            padding-top: 110px;
+
+            h1{
+                /* font-family: Gotham; */
+                font-size: 46px;
+
+                span{
+                    display: block;
+                    color: var(--primary-color);
+                    text-decoration: underline;
+                }
+            }
+            p{
+                font-weight: var(--font-normal);
+                font-size: 20px;
+                /* leading-trim: NONE; */
+                line-height: 30px;
+                margin: 20px 0;
+            }
+        }
+        .banner-img{
+            width: 50%;
+            padding-bottom: 20px;
+
+            img{
+                width: 100%;
+            }
+        }
+    }
+}
+/***********************************************************************
+                    Banner Section Design End Here 
+************************************************************************/
+
+/***********************************************************************
+                    Partner Section Design Start Here 
+************************************************************************/
+.partner{
+    padding: 80px 0;
+
+    h3{
+        text-align: center;
+        line-height: 30px;
+        margin-bottom: 20px;
+    }
+    .partner-items{
+        justify-content: space-between;
+        width: 85%;
+        margin: 0 auto;
+
+        div{
+            width: calc((100% / 5) - 30px);
+            border: 1px solid gray;
+            border-radius: 16px;
+            padding: 20px 0;
+        }
+    }
+}
+/***********************************************************************
+                    Partner Section Design End Here 
+************************************************************************/
+
+/***********************************************************************
+                    Offer Area Design Start Here 
+************************************************************************/
+.offer-area{
+    background-image: var(--body-gradient-color);
+    padding: 80px 0;
+
+    .container{
+
+        h2{
+            
+            span{
+                
+            }
+        }
+        .offer-items{
+            margin: 50px 0;
+
+            .offer-card{
+                width: calc((100% / 3) - 20px);
+                background-color: white;
+                border-radius: 10px;
+                transition: var(--transition);
+                &:hover{
+                    box-shadow: 10px 28px 42px 0 #0554F229;
+                }
+
+                .card-img{
+                    position: relative;
+                    img{
+                        width: 100%;
+                    }
+                    .badge{
+                        position: absolute;
+                        top: 14px;
+                        right: 14px;
+                        background-color: rgba(255, 255, 255, 0.6);
+                        padding: 8px;
+                        border-radius: 6px;
+                        font-weight: 500;
+                    }
+                }
+                .card-text{
+                    padding: 15px;
+                    h3{
+                        
+                    }
+                    .type{
+                        padding: 10px 0;
+                        i{
+                            color: var(--primary-color);
+                        }
+                    }
+                    .h-rule{
+                        height: 8px;
+                        width: 100%;
+                        background-color: #DBDEFF;
+                        border-radius: 10px;
+                        position: relative;
+                        margin: 6px 0 20px 0;
+
+                        span{
+                            position: absolute;
+                            width: 65%;
+                            height: 8px;
+                            border-radius: 10px;
+                            background-color: var(--primary-color);
+                        }
+                    }
+                    .price{
+                        padding: 6px 0;
+                    }
+                    .card-btn{
+                        text-align: center;
+
+                        a{
+                        display: inline-block;
+                        border: 1px solid rgb(183, 183, 216);
+                        padding: 10px 15px;
+                        border-radius: 8px;
+                        transition: var(--transition);
+                        margin: 30px 0;
+                    }
+                    }
+                }
+            }
+        }
+        .offer-details-btn{
+            text-align: center;
+            
+            a{
+                display: inline-block;
+            }
+        }
+    }
+}
+/***********************************************************************
+                    Offer Area Design End Here 
+************************************************************************/
+/***********************************************************************
+                    Step Area Design Start Here 
+************************************************************************/
+.step-area{
+    padding: 80px 0;
+
+    .container{
+
+        h2{
+            span{
+                display: block;
+            }
+        }
+        > p{
+            text-align: center;
+            font-weight: var(--font-normal);
+            font-size: 18px;
+            width: 580px;
+            line-height: 30px;
+            margin: 10px auto 0 auto;
+        }
+        .total-steps{
+            margin: 45px 0;
+
+            .step{
+                width: calc(100% / 4);
+                padding: 0 20px;
+
+                .step-img{
+                    text-align: center;
+
+                    img{
+                        width: 90px;
+                        height: 90px;
+                        padding: 10px;
+                        border-radius: 50%;
+                        border: 9px solid #5965E740;
+                        box-shadow: 0 10px 25px 0 #5965E740;
+                    }
+                }
+                .step-text{
+                    text-align: center;
+
+                    h3{
+                        margin: 20px 0 10px 0;
+                    }
+                    p{
+                        margin-bottom: 0;
+                    }
+                }
+                &:nth-child(even){
+                    margin-top: 40px;
+                }
+            }
+        }
+        .step-btn{
+            text-align: center;
+
+            a{
+                margin: 0 15px;
+            }
+            a:nth-child(2){
+                border: 1px solid #D1DCF4;
+                border-radius: 8px;
+                padding: 14px 26px;
+                color: var(--primary-color);
+                font-weight: var(--font-bold);
+                transition: var(--transition);
+
+                &:hover{
+                    background-color: var(--primary-color);
+                    color: white;
+                }
+            }
+        }
+    }
+}
+/***********************************************************************
+                    Step Area Design End Here 
+************************************************************************/
+
+/***********************************************************************
+                    Customer Review Area Start 
+************************************************************************/
+.customer-review-area{
+        background-image: var(--body-gradient-color);
+        padding: 80px 0;
+
+    .container{
+        h2{
+
+            span{
+                
+            }
+        }
+        .customer-review{
+            margin: 50px 0;
+
+            .reviews{
+                width: calc((100% / 2) - 30px);
+                background-color: white;
+                padding: 20px;
+                border-radius: 10px;
+
+                .star-icon{
+
+                    i{
+                        color: #FFB619;
+                        margin: 15px 0;
+                    }
+                }
+
+                p{
+                    line-height: 26px;
+                    margin: 10px 0;
+                }
+
+                .customer-profile{
+
+                    .customer-photo{
+                        img{
+                        width: 70px;
+                        border-radius: 50%;
+                        box-shadow: 0px 20px 45px 0px #5965E740;
+                        margin-top: 50%;
+                        transform: translateY(-25%);
+                    }
+                    }
+                    .customer-name{
+                        margin: 0 auto 0 15px;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                    }
+                    .customer-comma{
+
+                        i{
+                            color: #5965E724;
+                            font-size: 120px;
+                        }
+                    }
+                }
+            }
+        }
+        .review-btn{
+            text-align: center;
+        }
+    }
+}
+/***********************************************************************
+                    Customer Review Area End 
+************************************************************************/
+
+/***********************************************************************
+                    Advantages Area Start Here
+************************************************************************/
+.advantage-area{
+    padding: 50px 0;
+
+    .container{
+        h2{
+            span{
+                display: block;
+            }
+        }
+       > p{
+            text-align: center;
+            line-height: 26px;
+            font-size: 18px;
+            width: 700px;
+            margin: 15px auto 40px auto;
+        }
+        .advantage-container{
+            margin: 40px 0;
+
+            .advantage-item{
+                width: calc((100% / 4) - 30px);
+                text-align: center;
+                padding: 20px;
+                border-radius: 16px;
+                box-shadow: 10px 28px 72px 0px #0554F21A;
+
+                .advantage-img{
+
+                    img{
+
+                    }
+                }
+                .advantage-text{
+                    h3{
+                        margin: 15px 0;
+                    }
+                    p{
+                        line-height: 26px;
+                    }
+                }
+            }
+        }
+    }
+}
+/***********************************************************************
+                    Advantages Area End Here
+************************************************************************/
+
+/***********************************************************************
+                    Form Area Start From Here
+************************************************************************/
+.contact-area{
+    background-image: var(--body-gradient-color);
+    padding: 80px 0;
+
+    .container{
+
+        .contact-form{
+            width: 60%;
+
+            h2{
+                text-align: left;
+                span{
+                    display: block;
+                }
+            }
+           > p{
+                width: 500px;
+                font-size: 18px;
+                line-height: 28px;
+                margin: 8px 0 20px 0;
+            }
+            form{
+                
+                .names{
+                    .name{
+                        width: calc(50% - 20px);
+                    }
+
+                    input{
+                        width: 100%;
+                        font-size: 20px;
+                        padding: 15px;
+                        border-radius: 8px;
+                        margin-bottom: 20px;
+                        border: 1px solid #DCE8FF;
+                        box-shadow: 0px 15px 36px 0px #0554F214;
+                    }
+                }
+
+                .contacts{
+                    .contact{
+                        width: calc(50% - 20px);
+                    }
+                    input{
+                        width: 100%;
+                        font-size: 20px;
+                        padding: 15px;
+                        border-radius: 8px;
+                        margin-bottom: 20px;
+                        border: 1px solid #DCE8FF;
+                        box-shadow: 0px 15px 36px 0px #0554F214;
+                    }
+                }
+
+                textarea{
+                    width: 100%;
+                    font-size: 20px;
+                    padding: 10px;
+                    border-radius: 8px;
+                    border: 1px solid #DCE8FF;
+                    box-shadow: 0px 15px 36px 0px #0554F214;
+                }
+
+                input[type="checkbox"]{
+                    transform: scale(1.3);
+                    margin: 15px 7px;
+                }
+            }
+        }
+
+        .contact-address{
+            width: 40%;
+
+            .touch{
+                width: 90%;
+                margin: 0 auto;
+                background-color: var(--primary-color);
+                color: white;
+                padding: 50px;
+                border-radius: 15px;
+                scale: 0.850;
+                transition: var(--transition);
+                
+                &:hover{
+                    box-shadow: 10px 28px 52px 0 gray;
+                }
+                
+                h3{
+                    color: white;
+                    font-size: 30px;
+                }
+                p{
+                    line-height: 26px;
+                    margin: 15px 0;
+                }
+                hr{
+                    border: none;
+                    height: 1px;
+                    background-color: rgb(148, 148, 245);
+                }
+                .contact-item{
+
+                    margin-top: 30px;
+
+                    .icon{
+                        width: 30%;
+
+                        .circle{
+                            background-color: rgba(255, 255, 255, 0.15);
+                            width: 65px;
+                            height: 65px;
+                            border-radius: 50%;
+
+                            i{
+                                font-size: 25px;
+                            }
+                        }
+                    }
+                    .text{
+                        width: 70%;
+
+                        h4{
+                            color: white;
+                        }
+                        p{
+
+                        }
+                    }
+                }
+                
+                
+            }
+        }
+    }
+}
+/***********************************************************************
+                    Form Area Emd Here
+************************************************************************/
+
+/***********************************************************************
+                    Footer Area Start Here
+************************************************************************/
+footer{
+    background-color: #0E1336;
+    color: white;
+    padding: 50px 0;
+
+    .container{
+
+        .footer-items{
+            gap: 30px;
+
+            a{
+                color: #C1C1C1;
+            }
+
+            h3{
+                font-size: 22px;
+                color: white;
+                margin-bottom: 30px;
+            }
+
+            p{
+                color: #C1C1C1;
+                line-height: 26px;
+            }
+
+            .footer-item{
+
+            }
+
+            .logo{
+                flex: 2;
+                text-align: justify;
+
+                img{
+                    background-color: #F5F9FF;
+                    border-radius: 2px;
+                }
+                
+                p{
+                    line-height: 26px;
+                    margin: 36px 0;
+                }
+
+                .icons{
+
+                    a{
+                        display: inline-block;
+                        margin-right: 30px;
+
+                        i{
+                            font-size: 22px;
+                            color: white;
+                            transition: all 0.25s;
+
+                            &:hover{
+                                transform: scale(1.4);
+                            }
+                        }
+                    }
+                }
+            }
+            .investor, .site-map, .legal{
+                flex: 1;
+
+                p{
+                    line-height: 26px;
+                    margin: 20px 0;
+
+                    a{
+                        &:hover{
+                            text-decoration: underline;
+                            color: white;
+                        }
+                    }
+                }
+            }
+            .update{
+                flex: 2;
+
+                input{
+                    width: 100%;
+                    font-size: 20px;
+                    border-radius: 8px;
+                    padding: 10px 20px;
+                    margin: 10px 0 15px 0;
+                }
+                a{
+                    width: 100%;
+                    text-align: center;
+
+                    &:hover{
+                        color: white;
+                        font-weight: var(--font-bold);
+                        box-shadow: 2px 2px 10px 0 gainsboro;
+                    }
+                }
+            }
+        }
+        hr{
+            color: white;
+            margin: 40px 0 20px 0;
+        }
+        > p{
+            text-align: center;
+            /* margin: 20px 0; */
+        }
+    }
+}
+/***********************************************************************
+                    Footer Area End Here
+************************************************************************/
